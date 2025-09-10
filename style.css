@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    height: 1024px;
+    background-size: cover;
+    background-image: url("./image\ 1\ \(1\).png");
+
+
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nur {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.byur {
+    opacity: 9px;
+}
+
+.erty {
+    color: white;
+
+    width: 150px;
+    height: 30px;
+    padding: 10px;
+}
+
+h4 {
+    box-shadow: 5px 5px 10px black;
+    color: #fff;
+}
+
+.rasm {}
+
+.cuv {
+    display: flex;
+    border-radius: 7px;
+    box-shadow: 5px 5px 10px #fff;
+    opacity: 0.9;
+}
+
+.cuv:hover {
+
+    background-color: blue;
+}
+
+select {
+    box-shadow: 5px 5px 10px black;
+}
+
+.btn {
+    align-items: center;
+}
+
+.matn {
+    display: flex;
+    gap: 127px;
+    padding-top: 350px;
+}
+
+.navbar2 {
+    padding-bottom: 120x;
+
+}
+
+
+.matn h1 {
+    color: #9e9797;
+    text-align: center;
+    box-shadow: 5px 5px 10px orange;
+    background-color: black;
+}
+
+.van {
+    display: flex;
+    gap: 87px;
+}
+
+.name {
+    text-align: center;
+    padding: 58px;
+    color: #5A5555;
+    text-shadow: #fff;
+}
+
+.navbar3 {
+    background-color: black;
+}
+
+p {
+    color: #fff;
+}
+
+.ona {
+    background-color: #535353;
+    color: white;
+}
+
+.gyper {
+    display: flex;
+    gap: 87px;
+    padding: 169px;
+    padding-left: 57px;
+}
+
+.navbar4 {
+    background-color: orange;
+}
+
+.foat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.like {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
